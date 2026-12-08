@@ -1,0 +1,8 @@
+{
+  "name": "Trang Sách Kỳ Diệu",
+  "description": "Chương mở đầu: Khi tri thức thức tỉnh — Phim ngắn 2D Top-down Pixel Art, truyện tương tác và phòng thí nghiệm Khoa học tự nhiên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
